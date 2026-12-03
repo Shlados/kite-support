@@ -6,7 +6,7 @@ permalink: /privacy/
 
 # Kite — Privacy Policy
 
-_Last updated: 21 November 2026_
+_Last updated: 3 December 2026_
 
 Kite has accounts. You sign in with Apple or Google so your budget opens on any
 phone. Kite does not ask for your bank logins, has no advertising, collects
@@ -161,8 +161,9 @@ it, and you can turn it off in My account, Privacy, which removes it from the ap
 It needs you to be signed in, because it reads your budget from your account.
 
 When you ask a question, Kite's server reads your budget from your account (your
-pay schedule, bills, amounts and dates, and bill names unless you turn on **Hide
-bill names**) and sends the parts it needs, with your question, to **Anthropic**,
+pay schedule and income, bills, budgets, savings and debts, with their amounts,
+dates and balances, and their names unless you turn on **Hide names**) and sends
+the parts it needs to answer, with your question, to **Anthropic**,
 the company that makes Claude. Claude writes the reply. The figures in a reply
 come from Kite's own calculations, not from Claude, and Kite discards a reply
 that states a figure its calculations did not produce. Ask Kite can still be
