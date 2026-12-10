@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Get Kite</title>
+<meta name="description" content="Kite plans each paycheque: what's left to spend until the next payday.">
+<style>
+  body{font-family:-apple-system,system-ui,Inter,sans-serif;background:#FBF7F1;color:#1F1A33;margin:0;display:flex;min-height:100vh;align-items:center;justify-content:center;text-align:center}
+  main{padding:32px;max-width:420px}
+  h1{color:#3A2785;font-size:28px;margin:0 0 8px}
+  p{line-height:1.5;margin:0 0 24px}
+  a.btn{display:block;margin:12px 0;padding:14px;border-radius:999px;background:#3A2785;color:#fff;text-decoration:none;font-weight:600}
+</style>
+</head>
+<body>
+<main>
+  <h1>Kite</h1>
+  <p>Plan each paycheque: see what's left to spend until the next payday.<br>Planifiez chaque paie avec Kite.</p>
+  <a class="btn" id="ios" href="https://apps.apple.com/app/id6813244591">App Store</a>
+  <a class="btn" id="android" href="https://play.google.com/store/apps/details?id=ca.akodjenou.kite">Google Play</a>
+</main>
+<script>
+  // Shared from the app with ?src=share. Play keeps it as the install referrer;
+  // the App Store has no equivalent, so iOS installs are counted by the
+  // "How did you hear about Kite?" answer in onboarding instead.
+  var src = (new URLSearchParams(location.search).get('src') || 'web').replace(/[^a-z_]/g, '').slice(0, 20);
+  var play = 'https://play.google.com/store/apps/details?id=ca.akodjenou.kite&referrer=' + encodeURIComponent('utm_source=' + src + '&utm_medium=referral');
+  var ios = 'https://apps.apple.com/app/id6813244591';
+  document.getElementById('android').href = play;
+  var ua = navigator.userAgent;
+  if (/Android/i.test(ua)) location.replace(play);
+  else if (/iPhone|iPad|iPod/i.test(ua)) location.replace(ios);
+</script>
+</body>
+</html>
