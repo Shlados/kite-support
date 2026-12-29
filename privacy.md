@@ -6,10 +6,11 @@ permalink: /privacy/
 
 # Kite — Privacy Policy
 
-_Last updated: 3 December 2026_
+_Last updated: 28 December 2026_
 
-Kite has accounts. You sign in with Apple or Google so your budget opens on any
-phone. Kite does not ask for your bank logins, has no advertising, collects
+You can use Kite without an account: your budget then stays on your phone
+only. If you sign in with Apple or Google, it is backed up to your account and
+opens on any phone. Auto-capture needs an account. Kite does not ask for your bank logins, has no advertising, collects
 usage analytics only if you agree, and never sells your data or shares it for
 advertising or tracking.
 
@@ -91,8 +92,8 @@ Kite has no crash reporter and no advertising identifier.
 closed a couple of end-of-period recaps, Kite may also show a short card in the
 app, never less than two weeks apart: showing you how to add the widget, asking
 you to share Kite, rate it, tell me how you budget with someone, or try the
-purchase planner, or, if you used Kite before accounts existed and have not
-signed in, asking you to sign in (once a week until you do). When you have
+purchase planner. If you have not signed in, Kite asks you to once you have
+been logging expenses for a week, and again a week later, three times at most. When you have
 closed your 3rd, 6th or 12th pay period, one more card says so and offers to
 share Kite; the message it prepares says how many periods you have closed and
 nothing from your budget. Each card has a button and a close (×). The store
@@ -222,10 +223,11 @@ To know whether Kite works for people, Kite's server keeps a few counts that
 are not linked to any account or device:
 
 - each step of the sign-in screen (shown, tapped Apple or Google, succeeded,
-  failed or cancelled), with the platform and the day;
-- for signed-in people, one mark a day that Kite was opened and one that
-  something was done in it (an expense logged or a bill paid), with the
-  platform and the day;
+  failed or cancelled), with what opened it (setup, a reminder, auto-capture
+  or My account), the platform and the day;
+- one mark a day that Kite was opened and one that something was done in it
+  (an expense logged or a bill paid), with the platform and the day, whether
+  or not you have an account;
 - if you delete your account and choose to say why, the reason you picked.
 
 They hold no ID, no amounts and nothing you entered, so they cannot be traced
